@@ -96,3 +96,11 @@ catalog.sort(key=calculate_score, reverse=True)
 # Infinity
 val = float('inf')
 val = float('-inf') # negative infinity
+
+# Frequency from a List
+freq = {}
+for i in s:
+    freq{i} = freq.get(item, 0) + 1
+
+# Sort by Frequency
+sorted_freq = dict(sorted(freq.items(), key=lambda x: x[1], reverse=True))
