@@ -109,3 +109,6 @@ sorted_freq = dict(sorted(freq.items(), key=lambda x: x[1], reverse=True))
 unique_numbers = sorted(set(numbers))
 k_th_highest = unique_numbers[-k]
 k_th_smallest = unique_numbers[(k-1)]
+
+# list of all positions of an element (target)
+positions = [i for i, val in enumerate(items) if val == target]
