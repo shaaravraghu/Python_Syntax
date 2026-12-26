@@ -104,3 +104,8 @@ for i in s:
 
 # Sort by Frequency
 sorted_freq = dict(sorted(freq.items(), key=lambda x: x[1], reverse=True))
+
+# k-th smallest/ largest element
+unique_numbers = sorted(set(numbers))
+k_th_highest = unique_numbers[-k]
+k_th_smallest = unique_numbers[(k-1)]
